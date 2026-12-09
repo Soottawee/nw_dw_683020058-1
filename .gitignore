@@ -1,5 +1,4 @@
 .venv/
-venv/
 *.duckdb
 *.duckdb.wal
 target/
@@ -7,5 +6,4 @@ logs/
 dbt_packages/
 .user.yml
 __pycache__/
-*.pyc
 .DS_Store
